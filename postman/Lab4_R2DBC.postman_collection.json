@@ -915,5 +915,20 @@
         }
       ]
     }
-  ]
+  ],
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "username",
+        "value": "1111",
+        "type": "string"
+      },
+      {
+        "key": "password",
+        "value": "1111",
+        "type": "string"
+      }
+    ]
+  }
 }
