@@ -1,0 +1,1 @@
+<template><span class="status-pill" :class="status"><span></span>{{statusLabels[status] || status}}</span></template><script setup>import {statusLabels} from '../domain.mjs';defineProps({status:String})</script>

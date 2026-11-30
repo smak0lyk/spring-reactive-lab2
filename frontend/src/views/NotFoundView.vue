@@ -1,0 +1,1 @@
+<template><div class="panel empty-state"><strong>404 · Сторінку не знайдено</strong><p>Перевірте адресу або поверніться до огляду.</p><RouterLink class="btn btn-primary" to="/">На головну</RouterLink></div></template>
